@@ -1,0 +1,19 @@
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+a02-deployment.tfplan
+
+# Sensitive configuration
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+
+# Credentials and local outputs
+credentials
+outputs.json
+backend-health.log
+nginx.crt
